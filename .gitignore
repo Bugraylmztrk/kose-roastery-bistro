@@ -1,0 +1,9 @@
+# Yerel ders teslim paketi ve rapor taslakları
+*.zip
+KoseRoastery_OmerFarukYilmaz_ArifKulte/
+rapor.html
+PROJE_RAPORU.md
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
